@@ -1,0 +1,8 @@
+### Die Straßen Wiens - Das Quiz ###
+
+
+streets <- read.table("StrVerz_90001Wien.txt", sep = ";")
+streets[, 1:3] <- NULL
+streets[, 2:4] <- NULL
+streets[, 3] <- NULL
+names(streets) <- c("Straßenname", "Bezirk")
